@@ -19,6 +19,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "performance_app"
+rootProject.name = "performance_app_dart"
 include(":app")
  
